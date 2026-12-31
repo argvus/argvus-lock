@@ -1,0 +1,8 @@
+# The jobs are described in the included file. The GitHub counterparts are in
+# .github/workflows/.
+include:
+  - project: orbitbits/packaging
+    ref: main
+    file: /ci/gitlab/arch-package.yml
+    inputs:
+      pkgbuild_dir: packaging/arch/remote
